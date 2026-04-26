@@ -161,7 +161,7 @@ a {
   animation: float 6s ease-in-out infinite;
 }
 
-.hero-image img {
+.hero-image img, .hero-image video {
   width: 100%;
   height: auto;
   display: block;
