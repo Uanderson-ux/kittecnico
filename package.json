@@ -1,0 +1,13 @@
+{
+  "name": "kit-tecnico-chat",
+  "version": "1.0.0",
+  "description": "Virtual assistant for Kit Técnico",
+  "main": "script.js",
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "openai": "^4.52.0"
+  }
+}

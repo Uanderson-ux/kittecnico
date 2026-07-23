@@ -1,0 +1,9 @@
+# Local environment variables containing secret API keys
+.env
+
+# Dependencies
+node_modules/
+
+# Local Netlify build and dev folders
+.netlify/
+dist/
