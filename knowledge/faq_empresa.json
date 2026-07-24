@@ -1,0 +1,52 @@
+[
+  {
+    "id": "empresa_info",
+    "title": "Informações sobre a empresa",
+    "keywords": ["empresa", "juridica", "cnpj", "quem vende", "quem distribui"],
+    "patterns": [
+      "e uma empresa",
+      "quem distribui o kit",
+      "quem vende o kit",
+      "empresa vendedora",
+      "empresa distribuidora",
+      "kittecnico pro",
+      "kit tecnico pro",
+      "a empresa tem site",
+      "qual e o site da empresa",
+      "onde fica a empresa",
+      "como funciona a empresa",
+      "a empresa e reconhecida",
+      "a empresa e registrada",
+      "tem cnpj registrado",
+      "a kiwify vende",
+      "distribui pela kiwify"
+    ],
+    "response": "O Kit Técnico é comercializado pela KitTecnico.Pro, distribuído através da plataforma Kiwify, uma das maiores plataformas de produtos digitais do Brasil.",
+    "followup": "Tem mais alguma dúvida sobre a empresa ou o produto?",
+    "priority": 1
+  },
+  {
+    "id": "kiwify",
+    "title": "Plataforma Kiwify",
+    "keywords": ["kiwify", "plataforma", "marketplace", "onde comprar"],
+    "patterns": [
+      "o que e kiwify",
+      "kiwify e confiavel",
+      "kiwify e segura",
+      "comprar pela kiwify",
+      "kiwify funciona",
+      "e vendido pela kiwify",
+      "kiwify e boa",
+      "a kiwify e reconhecida",
+      "ja ouvi falar da kiwify",
+      "nunca ouvi falar da kiwify",
+      "kiwify e uma plataforma segura",
+      "preciso ter conta na kiwify",
+      "cadastro na kiwify",
+      "como funciona a kiwify"
+    ],
+    "response": "A Kiwify é uma das maiores e mais confiáveis plataformas de produtos digitais do Brasil, processando milhões de transações com total segurança.",
+    "followup": "Tem mais alguma dúvida sobre a plataforma de pagamento?",
+    "priority": 1
+  }
+]
